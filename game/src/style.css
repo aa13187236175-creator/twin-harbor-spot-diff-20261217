@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: linear-gradient(#10283f, #1d4a63); color: #f6ecd7; }
+#hud { display: flex; gap: 22px; align-items: center; padding: 12px 20px; flex-wrap: wrap; }
+#hud h1 { margin: 0; font-size: 30px; letter-spacing: 1px; color: #ffd97a; }
+#sceneName { font-size: 19px; font-style: italic; }
+#counter, #timer, #score { font-size: 19px; background: rgba(0,0,0,.35); padding: 6px 14px; border-radius: 20px; }
+#counter b { color: #ff8f6b; font-size: 23px; }
+button { font: inherit; font-size: 16px; padding: 7px 16px; border-radius: 20px; border: 2px solid #ffd97a; background: #274b63; color: #ffe9b0; cursor: pointer; }
+button:hover { background: #35617f; }
+#stage { display: flex; gap: 18px; justify-content: center; padding: 4px 16px; }
+figure { margin: 0; text-align: center; }
+canvas { border: 6px solid #e8d9ae; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.5); cursor: crosshair; background: #bfe3f2; }
+figcaption { margin-top: 6px; font-size: 16px; color: #cfe3ee; }
+#msg { text-align: center; font-size: 17px; margin: 8px 0 14px; color: #ffe9b0; min-height: 22px; }
